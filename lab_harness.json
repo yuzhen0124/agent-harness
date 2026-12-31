@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "routes": {
+    "autonomous_local": ["{python}", "lab_entry.py"],
+    "tracetrial_bench": ["{python}", "lab_entry.py"]
+  }
+}

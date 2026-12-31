@@ -1,0 +1,20 @@
+# 运行产物
+.runs/
+output/
+*.log
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 本地环境与备份
+.venv/
+venv/
+.env
+*.bak
+*.orig
+
+# 编辑器/系统
+.idea/
+.vscode/
+.DS_Store
